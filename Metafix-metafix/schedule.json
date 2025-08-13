@@ -1,0 +1,104 @@
+{
+  "schedules": {
+    "doctor123": {
+      "Monday": [
+        {
+          "time": "08:00 AM",
+          "status": "available",
+          "bookedBy": null,
+          "bookedUserName": null
+        },
+        {
+          "time": "09:00 AM",
+          "status": "booked",
+          "bookedBy": "user123",
+          "bookedUserName": "John Doe"
+        }
+      ],
+      "Tuesday": [
+        {
+          "time": "08:00 AM",
+          "status": "available",
+          "bookedBy": null,
+          "bookedUserName": null
+        },
+        {
+          "time": "09:00 AM",
+          "status": "available",
+          "bookedBy": null,
+          "bookedUserName": null
+        }
+      ],
+      "Wednesday": [
+        {
+          "time": "08:00 AM",
+          "status": "booked",
+          "bookedBy": "user456",
+          "bookedUserName": "Jane Smith"
+        },
+        {
+          "time": "09:00 AM",
+          "status": "available",
+          "bookedBy": null,
+          "bookedUserName": null
+        }
+      ],
+      "Thursday": [
+        {
+          "time": "08:00 AM",
+          "status": "available",
+          "bookedBy": null,
+          "bookedUserName": null
+        },
+        {
+          "time": "09:00 AM",
+          "status": "available",
+          "bookedBy": null,
+          "bookedUserName": null
+        }
+      ],
+      "Friday": [
+        {
+          "time": "08:00 AM",
+          "status": "available",
+          "bookedBy": null,
+          "bookedUserName": null
+        },
+        {
+          "time": "09:00 AM",
+          "status": "booked",
+          "bookedBy": "user789",
+          "bookedUserName": "Michael Lee"
+        }
+      ],
+      "Saturday": [
+        {
+          "time": "08:00 AM",
+          "status": "available",
+          "bookedBy": null,
+          "bookedUserName": null
+        },
+        {
+          "time": "09:00 AM",
+          "status": "available",
+          "bookedBy": null,
+          "bookedUserName": null
+        }
+      ],
+      "Sunday": [
+        {
+          "time": "08:00 AM",
+          "status": "available",
+          "bookedBy": null,
+          "bookedUserName": null
+        },
+        {
+          "time": "09:00 AM",
+          "status": "available",
+          "bookedBy": null,
+          "bookedUserName": null
+        }
+      ]
+    }
+  }
+}
